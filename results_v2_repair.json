@@ -1,0 +1,138 @@
+[
+  {
+    "seed": 29401,
+    "hard": true,
+    "metrics": {
+      "gl_recall": 0.6708,
+      "layers_gain": 0.133,
+      "holo_vs_guide": 0.0006,
+      "gl_vs_best_single": 0.2257,
+      "lion": 0.5733,
+      "german_only": 0.2933,
+      "tag_acc": 0.6932,
+      "tag_gain": 0.2614,
+      "cloth_gain": 0.1183,
+      "cloth": [
+        0.615,
+        0.7333,
+        0.5533
+      ],
+      "parallax_gain": 0.1233,
+      "parallax": [
+        0.625,
+        0.7483,
+        0.5617
+      ],
+      "scale_gain": 0.0733,
+      "latency_drop": 0.3283,
+      "en_fr_gap": 0.0187,
+      "audio_gap": 0.0156,
+      "archive_gain": 0.4467,
+      "frame_gain": 0.0756,
+      "mirror_drop": 0.2783,
+      "leakage": 0,
+      "null_acc": 0.185,
+      "abstain_gain": 0.0594,
+      "abstain_coverage": 0.6712
+    },
+    "checks": {
+      "U01": false,
+      "U02": true,
+      "U03": false,
+      "U04": true,
+      "U05": false,
+      "U06": false,
+      "U07": false,
+      "U08": true,
+      "U09": true,
+      "U10": true,
+      "U11": true,
+      "U12": true,
+      "U13": true,
+      "U14": true,
+      "U15": true,
+      "U16": true,
+      "U17": true,
+      "U18": true,
+      "U19": true,
+      "U20": false
+    },
+    "score": "14/20",
+    "breaks": [
+      "U01",
+      "U03",
+      "U05",
+      "U06",
+      "U07",
+      "U20"
+    ]
+  },
+  {
+    "seed": 29402,
+    "hard": true,
+    "metrics": {
+      "gl_recall": 0.6735,
+      "layers_gain": 0.1234,
+      "holo_vs_guide": -0.0012,
+      "gl_vs_best_single": 0.2354,
+      "lion": 0.5667,
+      "german_only": 0.3133,
+      "tag_acc": 0.675,
+      "tag_gain": 0.2435,
+      "cloth_gain": 0.155,
+      "cloth": [
+        0.6267,
+        0.7817,
+        0.5817
+      ],
+      "parallax_gain": 0.06,
+      "parallax": [
+        0.665,
+        0.725,
+        0.5533
+      ],
+      "scale_gain": 0.0489,
+      "latency_drop": 0.2683,
+      "en_fr_gap": 0.0216,
+      "audio_gap": 0.0248,
+      "archive_gain": 0.4579,
+      "frame_gain": 0.1094,
+      "mirror_drop": 0.2733,
+      "leakage": 0,
+      "null_acc": 0.1483,
+      "abstain_gain": 0.0613,
+      "abstain_coverage": 0.6734
+    },
+    "checks": {
+      "U01": false,
+      "U02": true,
+      "U03": false,
+      "U04": true,
+      "U05": false,
+      "U06": false,
+      "U07": false,
+      "U08": true,
+      "U09": true,
+      "U10": true,
+      "U11": true,
+      "U12": true,
+      "U13": true,
+      "U14": true,
+      "U15": true,
+      "U16": true,
+      "U17": true,
+      "U18": true,
+      "U19": true,
+      "U20": false
+    },
+    "score": "14/20",
+    "breaks": [
+      "U01",
+      "U03",
+      "U05",
+      "U06",
+      "U07",
+      "U20"
+    ]
+  }
+]

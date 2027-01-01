@@ -1,0 +1,89 @@
+{
+  "status_tags": [
+    "REPORTED",
+    "TARGET",
+    "SYNTHETIC"
+  ],
+  "facts": [
+    {
+      "id": "nb-name",
+      "flag": "new-brunswick",
+      "status": "REPORTED",
+      "en": "Brunswick = Braunschweig; named 1784 honouring George III, Duke/Elector of Brunswick-Luneburg",
+      "fr": "Brunswick = Braunschweig; nomme en 1784 en l'honneur de George III, duc/electeur de Brunswick-Lunebourg",
+      "source": "SOURCES.md (Gov. of Canada; Goethe-Institut Canada)"
+    },
+    {
+      "id": "nb-lion",
+      "flag": "new-brunswick",
+      "status": "REPORTED",
+      "en": "Gold lion on red reflects BOTH England AND the Duchy of Brunswick - not German-only",
+      "fr": "Le lion d'or sur rouge reflete l'Angleterre ET le duche de Brunswick - pas seulement l'Allemagne",
+      "source": "SOURCES.md (Government of New Brunswick)"
+    },
+    {
+      "id": "nb-ship",
+      "flag": "new-brunswick",
+      "status": "REPORTED",
+      "en": "Ancient galley (lymphad): shipping + shipbuilding; Loyalist arrival is a secondary reading",
+      "fr": "Galere ancienne (lymphad) : navigation + construction navale; l'arrivee loyaliste est une lecture secondaire",
+      "source": "SOURCES.md (Government of New Brunswick)"
+    },
+    {
+      "id": "nb-dates",
+      "flag": "new-brunswick",
+      "status": "REPORTED",
+      "en": "Arms 26 May 1868 (Queen Victoria); flag proclaimed 24 Feb 1965",
+      "fr": "Armes le 26 mai 1868 (reine Victoria); drapeau proclame le 24 fevrier 1965",
+      "source": "SOURCES.md (Government of New Brunswick)"
+    },
+    {
+      "id": "nb-peoples",
+      "flag": "new-brunswick",
+      "status": "REPORTED",
+      "en": "Mi'kmaq, Wolastoqiyik, Passamaquoddy, Acadian, British/Loyalist, Scottish, Irish, German",
+      "fr": "Mi'kmaq, Wolastoqiyik, Passamaquoddy, Acadiens, Britanniques/Loyalistes, Ecossais, Irlandais, Allemands",
+      "source": "public names only; community stories closed until consent"
+    },
+    {
+      "id": "acadia-flag",
+      "flag": "acadia",
+      "status": "REPORTED",
+      "en": "Acadian flag adopted 1884 at Miscouche: blue white red, gold star",
+      "fr": "Drapeau acadien adopte en 1884 a Miscouche : bleu blanc rouge, etoile d'or",
+      "source": "starter set; verify primary source before public exhibit"
+    },
+    {
+      "id": "stage-layers",
+      "flag": "new-brunswick",
+      "status": "TARGET",
+      "en": "Five layers peel open: SEE, SYMBOLS, ORIGIN JOURNEY, PEOPLES, TODAY (staging target)",
+      "fr": "Cinq couches s'ouvrent : VOIR, SYMBOLES, VOYAGE D'ORIGINE, PEUPLES, AUJOURD'HUI (cible de mise en scene)",
+      "source": "design target, not history"
+    },
+    {
+      "id": "stage-guide",
+      "flag": "new-brunswick",
+      "status": "TARGET",
+      "en": "Guide + layers on cheap light first; volumetric last (staging target)",
+      "fr": "Guide + couches sur lumiere peu chere d'abord; volumetrique en dernier (cible)",
+      "source": "design target, not history"
+    },
+    {
+      "id": "shader-cloth",
+      "flag": "new-brunswick",
+      "status": "SYNTHETIC",
+      "en": "Cloth wave is a synthetic shader; amplitude has an interior optimum in the toy",
+      "fr": "L'onde du tissu est un shader synthetique; amplitude optimale interieure dans le toy",
+      "source": "synthetic shader, not cloth physics of a real flag"
+    },
+    {
+      "id": "shader-parallax",
+      "flag": "new-brunswick",
+      "status": "SYNTHETIC",
+      "en": "Parallax depth is synthetic; excessive depth hurts symbol reading in the toy",
+      "fr": "La profondeur parallaxe est synthetique; trop de profondeur nuit a la lecture dans le toy",
+      "source": "synthetic shader, not optics of a real hologram"
+    }
+  ]
+}

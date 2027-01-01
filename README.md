@@ -1,6 +1,11 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
 <!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
-# holographic-flag-history-nb-world
+# Holographic-flag-history-nb-world
+
+Historical and optical study of flags across New Brunswick, Acadia, and the wider world—built for offline inspection and spatial/holographic presentation.
+
+- **Status tags:** `REPORTED` (archival dates/blazons) · `TARGET` (holographic staging) · `SYNTHETIC` (cloth/parallax shaders)
+- **Maintainer:** Jean-François Brisson (Fredericton, NB) · sparkainlpx.xyz
 
 **For a 5-year-old:** A flag is a picture that tells a story. Touch the lion,
 touch the ship, and the light shows you where the story travelled from.
@@ -40,11 +45,25 @@ DROP for now: volumetric purchase, hologram-without-guide headline,
 German-only lion story, any community story without consent.
 
 ## Scores (toy, synthetic visitors, breaks kept)
-Base 14/20 + 12/20; harder repair 10/20 + 11/20. C10 is INV (construction),
-quarantined. Headline audited down: layers beat a flat plaque strongly,
-but absolute recall stays under bar and a text+guide at equal budget
-matches/beats the hologram — the guide and the layers carry, not the gadget.
+V1 base 14/20 + 12/20, repair 10/20 + 11/20 (planted-probability
+consistency checks, superseded). V2 mechanistic upgrade: base 15/20 +
+15/20, harder repair 14/20 + 14/20. U18 INV quarantined. Headline
+audited down again: hologram-only vs text+guide at equal time is ~0
+(U03 break all sets), guide+layers recall 0.67-0.69 under the 0.70 bar
+(U01), NB dual-lion recall 0.57-0.59 under bar (U05) and German-only
+misconception 0.22-0.31 over bar (U06) — the misconception is stubborn,
+the guide and layers carry, not the gadget. Status-tag training,
+cloth/parallax interior optima, scale-with-distance, latency, archive,
+frame-first and mirror sensitivity hold in the toy. See UPGRADE_REPORT.md.
+Creation: `python3 holographic.py` builds offline `hologram.html`
+(canvas cloth+parallax, EN/FR, status chips, consent closed default,
+reduced-motion, high-contrast, no network).
 
 Classical toy simulation only. No claim about real visitors, learning,
 museums or cultures. Zero external replication. Sources in SOURCES.md.
-Run: `python3 checks.py` · `python3 attraction.py` · open `game.html`.
+V3 repeat-anchor upgrade: base 15/20 + 15/20, harder repair 15/20 +
+15/20. Repeat-anchor fixes dual-lion recall (0.72-0.76, German-only
+0.13-0.18) but costs overall recall at equal time (gain -0.023 to
+-0.009, V03/V04 breaks kept); hologram-only still ties text+guide
+(V06 break); parity carriers load-bearing. See UPGRADE_V3_REPORT.md.
+Run: `python3 upgrade_v3.py` · `python3 upgrade.py` · `python3 holographic.py` · open `hologram.html` (offline) or `game.html`.
