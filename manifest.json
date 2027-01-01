@@ -1,0 +1,28 @@
+{
+  "repo": "holographic-flag-history-nb-world",
+  "files": [
+    "CITATION.cff",
+    "DEEP_REVIEW.md",
+    "LICENSE",
+    "PREREG.sha256",
+    "PREREGISTRATION.md",
+    "README.md",
+    "REPORT.md",
+    "SOURCES.md",
+    "SUMMARY.md",
+    "ablations/README.md",
+    "attraction.py",
+    "checks.py",
+    "claims_addendum.json",
+    "claims_matrix.md",
+    "data/flags.json",
+    "game.html",
+    "poster.svg",
+    "replication-kit/README.md",
+    "replication-kit/run_replication.py",
+    "results.json",
+    "results_repair.json",
+    "tests/test_attraction.py"
+  ],
+  "workflows": 0
+}

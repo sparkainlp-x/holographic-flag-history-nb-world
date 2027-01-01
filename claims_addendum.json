@@ -1,0 +1,7 @@
+{
+  "frozen": "2027-01-01",
+  "toy_only": true,
+  "zero_external_replication": true,
+  "expected_pattern": "layers>plaque; guide>=hologram equal-budget; C01/C05/C06/C13/C15 under bar",
+  "sealed_seeds": "held outside repo, release after replicator commits"
+}
